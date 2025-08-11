@@ -8,10 +8,9 @@
 
 ## 🚀 About Me
 - 🎓 **Computer Science undergraduate**
-- 💼 Project Coordinator at **Programming Club USTC** (coordinated 5+ tech projects)
+- 💼 Mentorship Coordinator at **Programming Club USTC**
 - 🤖 Skilled in **Python, Machine Learning, Computer Vision**
-- 📊 Experienced with **NumPy, Pandas, scikit-learn, YOLOv8**
-- 🌱 Currently learning **FastAPI REST APIs** & **Flutter**
+- 📊 Experienced with **NumPy, Pandas, scikit-learn, YOLOv8, IoT**
 - 🎯 Goal: Build impactful solutions and share them with the world
 
 ---
@@ -19,14 +18,12 @@
 ## 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-FF6F00?style=for-the-badge&logo=opencv&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
@@ -47,16 +44,6 @@
 
 ## 🔥 Contribution Streak
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hi-Manta&theme=tokyonight)
-
----
-
-## 📈 Activity Graph
-![Zahid's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Hi-Manta&theme=tokyo-night)
-
----
-
-## 👀 Profile Views
-![Profile views](https://komarev.com/ghpvc/?username=Hi-Manta&color=blue)
 
 ---
 
